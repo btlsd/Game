@@ -1,0 +1,186 @@
+{
+  "regions": {
+    "metropolis": {
+      "name": "메트로폴리스 (에테르가드)",
+      "description": "인류의 마지막 보루이자 거대 요새 도시. 기업 연합이 지배하는 중앙 권력의 중심지.",
+      "type": "urban"
+    },
+    "dust_belt": {
+      "name": "더스트 벨트 (개척지)",
+      "description": "외계 테라포밍으로 환경이 뒤틀린 황량한 대지. 용병들이 활동하는 무법지대.",
+      "type": "wasteland"
+    }
+  },
+  "locations": {
+    "mercenary_office": {
+      "id": "mercenary_office",
+      "name": "용병 사무소",
+      "region": "metropolis",
+      "description": "창문 없는 콘크리트 건물. 용병들이 임무를 받고 보상을 받는 곳이며, 레벨업이 가능한 유일한 장소.",
+      "type": "headquarters",
+      "tier": 1,
+      "connections": ["city_street"],
+      "notable_npcs": ["manager_01"],
+      "services": ["level_up", "enzyme_supply"],
+      "danger_level": 0,
+      "atmosphere": "극도의 삭막함과 긴장감"
+    },
+    "city_street": {
+      "id": "city_street",
+      "name": "도시 거리",
+      "region": "metropolis",
+      "description": "수많은 상인과 용병들이 오가는 거리. 암시장으로 통하는 지하 통로도 존재한다.",
+      "type": "commerce",
+      "tier": 2,
+      "connections": ["mercenary_office", "slums", "black_market", "research_lab"],
+      "notable_npcs": ["merchant_01"],
+      "services": ["trading"],
+      "danger_level": 1,
+      "atmosphere": "활기차지만 수상한"
+    },
+    "slums": {
+      "id": "slums",
+      "name": "빈민가",
+      "region": "metropolis",
+      "description": "어둡고 위험한 지역. 사회에서 버려진 자들과 기계 용병들의 피난처.",
+      "type": "residential",
+      "tier": 3,
+      "connections": ["city_street", "black_market"],
+      "notable_npcs": [],
+      "services": ["information"],
+      "danger_level": 3,
+      "atmosphere": "절망적이고 불안정한"
+    },
+    "black_market": {
+      "id": "black_market",
+      "name": "암시장",
+      "region": "metropolis",
+      "description": "불법적인 거래와 금지된 기술이 거래되는 장소. 정부의 감시망이 약한 곳.",
+      "type": "black_market",
+      "tier": 4,
+      "connections": ["city_street", "slums"],
+      "notable_npcs": [],
+      "services": ["illegal_trading", "cybernetics"],
+      "danger_level": 4,
+      "atmosphere": "의심과 거래의 냄새"
+    },
+    "research_lab": {
+      "id": "research_lab",
+      "name": "유전자 연구소",
+      "region": "metropolis",
+      "description": "정부 직속의 비밀 연구시설. DNA 수정 시술과 효소 개발이 이루어지는 곳.",
+      "type": "research",
+      "tier": 3,
+      "connections": ["city_street"],
+      "notable_npcs": [],
+      "services": ["dna_modification"],
+      "danger_level": 2,
+      "atmosphere": "차갑고 살균된 과학의 냄새"
+    },
+    "abandoned_building": {
+      "id": "abandoned_building",
+      "name": "폐기된 고층건물",
+      "region": "dust_belt",
+      "description": "테라포밍의 여파로 버려진 거대한 건물. 내부는 이상 현상으로 뒤틀려 있다.",
+      "type": "ruins",
+      "tier": 5,
+      "connections": ["wasteland_crossroad"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 5,
+      "atmosphere": "불안정하고 현실이 왜곡된 듯한"
+    },
+    "military_factory": {
+      "id": "military_factory",
+      "name": "군수 공장",
+      "region": "dust_belt",
+      "description": "자동화된 무기 생산 시설. 여전히 가동 중인 로봇 시스템이 위협적이다.",
+      "type": "industrial",
+      "tier": 5,
+      "connections": ["industrial_sector"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 4,
+      "atmosphere": "금속 냄새와 기계음의 울림"
+    },
+    "general_factory": {
+      "id": "general_factory",
+      "name": "일반 공장",
+      "region": "dust_belt",
+      "description": "대량 생산 시설. 고철과 폐기된 기계들이 산더미를 이루고 있다.",
+      "type": "industrial",
+      "tier": 4,
+      "connections": ["industrial_sector"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 3,
+      "atmosphere": "녹슬고 오염된"
+    },
+    "processing_facility": {
+      "id": "processing_facility",
+      "name": "처리 시설",
+      "region": "dust_belt",
+      "description": "폐기물과 생물학적 표본을 처리하는 시설. 정체 모를 냄새가 진동한다.",
+      "type": "industrial",
+      "tier": 4,
+      "connections": ["industrial_sector"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 3,
+      "atmosphere": "독성이 나는 듯한"
+    },
+    "landfill": {
+      "id": "landfill",
+      "name": "대규모 폐기장",
+      "region": "dust_belt",
+      "description": "버려진 모든 것들이 쌓여 있는 곳. 이상 생물들과 변이 기계들이 출몰한다.",
+      "type": "wasteland",
+      "tier": 6,
+      "connections": ["wasteland_crossroad"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 5,
+      "atmosphere": "절망과 썩음의 냄새"
+    },
+    "wasteland_crossroad": {
+      "id": "wasteland_crossroad",
+      "name": "황무지 십자로",
+      "region": "dust_belt",
+      "description": "더스트 벨트의 주요 교차로. 가혹한 환경이지만 중요한 이동 거점이다.",
+      "type": "crossroad",
+      "tier": 4,
+      "connections": ["abandoned_building", "landfill", "industrial_sector"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 3,
+      "atmosphere": "고요하지만 위협적인"
+    },
+    "industrial_sector": {
+      "id": "industrial_sector",
+      "name": "산업 지구",
+      "region": "dust_belt",
+      "description": "군수, 일반, 처리 시설들이 모여 있는 지구. 복합적인 위험이 존재한다.",
+      "type": "industrial",
+      "tier": 4,
+      "connections": ["military_factory", "general_factory", "processing_facility", "wasteland_crossroad"],
+      "notable_npcs": [],
+      "services": [],
+      "danger_level": 4,
+      "atmosphere": "무질서하고 혼란스러운"
+    }
+  },
+  "fast_travel_map": {
+    "mercenary_office": ["city_street"],
+    "city_street": ["mercenary_office", "slums", "black_market", "research_lab"],
+    "slums": ["city_street", "black_market"],
+    "black_market": ["city_street", "slums"],
+    "research_lab": ["city_street"],
+    "wasteland_crossroad": ["abandoned_building", "landfill", "industrial_sector"],
+    "abandoned_building": ["wasteland_crossroad"],
+    "landfill": ["wasteland_crossroad"],
+    "industrial_sector": ["military_factory", "general_factory", "processing_facility", "wasteland_crossroad"],
+    "military_factory": ["industrial_sector"],
+    "general_factory": ["industrial_sector"],
+    "processing_facility": ["industrial_sector"]
+  }
+}

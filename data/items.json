@@ -1,0 +1,62 @@
+{
+  "items": {
+    "credit_chip_100": {
+      "id": "credit_chip_100",
+      "name": "크레딧 칩 (100cr)",
+      "type": "currency",
+      "value": 100,
+      "weight": 0.1,
+      "rarity": "common",
+      "description": "거래에 사용되는 통화입니다.",
+      "sellable": false
+    },
+    "stimpack": {
+      "id": "stimpack",
+      "name": "스팀팩",
+      "type": "consumable",
+      "effect": {"mental": 20},
+      "value": 150,
+      "weight": 0.5,
+      "rarity": "common",
+      "description": "신경 안정도를 빠르게 회복시킵니다."
+    },
+    "repair_kit": {
+      "id": "repair_kit",
+      "name": "수리 킷",
+      "type": "consumable",
+      "effect": {"hp": 30},
+      "value": 200,
+      "weight": 1.0,
+      "rarity": "common",
+      "description": "신체 손상을 수리합니다."
+    },
+    "data_chip": {
+      "id": "data_chip",
+      "name": "데이터 칩",
+      "type": "quest_item",
+      "value": 500,
+      "weight": 0.2,
+      "rarity": "rare",
+      "description": "기업 비밀이 담긴 데이터 칩입니다."
+    },
+    "hacking_device": {
+      "id": "hacking_device",
+      "name": "해킹 장비",
+      "type": "tool",
+      "value": 800,
+      "weight": 2.0,
+      "rarity": "rare",
+      "description": "보안 시스템을 해킹하는 데 사용됩니다."
+    },
+    "combat_stim": {
+      "id": "combat_stim",
+      "name": "전투 자극제",
+      "type": "consumable",
+      "effect": {"strength": 3, "stamina": 50},
+      "value": 300,
+      "weight": 0.3,
+      "rarity": "uncommon",
+      "description": "일시적으로 신체 능력을 증강시킵니다."
+    }
+  }
+}

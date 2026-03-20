@@ -1,0 +1,84 @@
+{
+  "world": {
+    "current_location": "mercenary_office",
+    "time": {
+      "day": 1,
+      "hour": 9,
+      "date": "2250-01-15"
+    }
+  },
+  "npcs": {
+    "manager_01": {
+      "id": "manager_01",
+      "name": "용병 사무소 관리인",
+      "location": "mercenary_office",
+      "status": "available",
+      "relationship": 0,
+      "inventory": {
+        "owner_id": "manager_01",
+        "owner_name": "용병 사무소 관리인",
+        "max_weight": 50.0,
+        "items": {
+          "stimpack": 5,
+          "repair_kit": 3,
+          "combat_stim": 2
+        }
+      }
+    },
+    "merchant_01": {
+      "id": "merchant_01",
+      "name": "거리의 상인",
+      "location": "city_street",
+      "status": "available",
+      "relationship": 0,
+      "inventory": {
+        "owner_id": "merchant_01",
+        "owner_name": "거리의 상인",
+        "max_weight": 50.0,
+        "items": {
+          "credit_chip_100": 10,
+          "stimpack": 8,
+          "repair_kit": 5,
+          "hacking_device": 1
+        }
+      }
+    }
+  },
+  "locations": {
+    "mercenary_office": {
+      "id": "mercenary_office",
+      "name": "용병 사무소",
+      "description": "용병들이 임무를 받고 보상을 받는 장소입니다.",
+      "exits": ["city_street"]
+    },
+    "city_street": {
+      "id": "city_street",
+      "name": "도시 거리",
+      "description": "수많은 상인과 용병들이 오가는 거리입니다.",
+      "exits": ["mercenary_office", "slums", "black_market"],
+      "npcs": ["merchant_01"]
+    },
+    "slums": {
+      "id": "slums",
+      "name": "빈민가",
+      "description": "어둡고 위험한 지역입니다.",
+      "exits": ["city_street"]
+    },
+    "black_market": {
+      "id": "black_market",
+      "name": "암시장",
+      "description": "불법적인 거래가 이루어지는 장소입니다.",
+      "exits": ["city_street"]
+    }
+  },
+  "quests": {
+    "first_quest": {
+      "id": "first_quest",
+      "name": "첫 번째 임무",
+      "status": "not_started",
+      "description": "생존 스킬을 익혀야 합니다.",
+      "reward_credits": 200,
+      "reward_items": []
+    }
+  }
+}

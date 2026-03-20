@@ -1,0 +1,188 @@
+{
+  "actions": {
+    "rest": {
+      "id": "rest",
+      "name": "휴식",
+      "description": "체력과 정신을 회복합니다.",
+      "category": "survival",
+      "time_cost": 60,
+      "requirements": {
+        "min_level": 1
+      },
+      "effects": {
+        "stamina": 30,
+        "mental": 20
+      },
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "intelligence": 0.05
+        }
+      }
+    },
+    "trade": {
+      "id": "trade",
+      "name": "거래",
+      "description": "NPC와 물품을 거래합니다.",
+      "category": "interaction",
+      "time_cost": 15,
+      "requirements": {
+        "min_level": 1
+      },
+      "effects": {},
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "intelligence": 0.1,
+          "perception": 0.05
+        }
+      }
+    },
+    "steal": {
+      "id": "steal",
+      "name": "소매치기",
+      "description": "NPC에게서 물건을 훔칩니다.",
+      "category": "interaction",
+      "time_cost": 30,
+      "requirements": {
+        "min_level": 1,
+        "min_agility": 8
+      },
+      "effects": {},
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "agility": 0.2,
+          "perception": -0.1
+        }
+      },
+      "risk": {
+        "failure_stamina_cost": 5,
+        "failure_mental_cost": 20
+      }
+    },
+    "scavenge": {
+      "id": "scavenge",
+      "name": "탐험/채집",
+      "description": "황무지에서 자원을 탐험하고 채집합니다.",
+      "category": "exploration",
+      "time_cost": 120,
+      "requirements": {
+        "min_level": 1
+      },
+      "effects": {
+        "stamina": -40
+      },
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "perception": 0.2,
+          "strength": 0.1,
+          "intelligence": 0.05
+        }
+      },
+      "danger": {
+        "description": "외계 생물이나 기계에 조우할 수 있습니다.",
+        "hazard_level": "high"
+      }
+    },
+    "research": {
+      "id": "research",
+      "name": "연구/학습",
+      "description": "기술이나 지식을 연구합니다.",
+      "category": "advancement",
+      "time_cost": 90,
+      "requirements": {
+        "min_level": 1,
+        "min_intelligence": 10
+      },
+      "effects": {
+        "mental": -10
+      },
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "intelligence": 0.3,
+          "perception": 0.1
+        }
+      }
+    },
+    "combat_training": {
+      "id": "combat_training",
+      "name": "전투 훈련",
+      "description": "전투 기술을 연습합니다.",
+      "category": "advancement",
+      "time_cost": 120,
+      "requirements": {
+        "min_level": 1
+      },
+      "effects": {
+        "stamina": -50,
+        "mental": -5
+      },
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "strength": 0.15,
+          "agility": 0.15,
+          "intelligence": 0.1
+        }
+      }
+    },
+    "visit_npc": {
+      "id": "visit_npc",
+      "name": "NPC 방문",
+      "description": "특정 NPC를 방문하고 대화합니다.",
+      "category": "interaction",
+      "time_cost": 20,
+      "requirements": {
+        "min_level": 1
+      },
+      "effects": {},
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "intelligence": 0.15,
+          "perception": 0.1
+        }
+      }
+    },
+    "move_location": {
+      "id": "move_location",
+      "name": "이동",
+      "description": "한 위치에서 다른 위치로 이동합니다.",
+      "category": "movement",
+      "time_cost": 30,
+      "requirements": {
+        "min_level": 1
+      },
+      "effects": {
+        "stamina": -10
+      },
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {
+          "agility": 0.1
+        }
+      }
+    },
+    "get_enzyme": {
+      "id": "get_enzyme",
+      "name": "효소 투여",
+      "description": "용병 사무소에서 K-하이드롤레이즈 효소를 투여받습니다.",
+      "category": "survival",
+      "time_cost": 10,
+      "requirements": {
+        "min_level": 1,
+        "location": "mercenary_office"
+      },
+      "effects": {
+        "enzyme_health": 72
+      },
+      "efficiency": {
+        "base": 1.0,
+        "modifiers": {}
+      }
+    }
+  }
+}

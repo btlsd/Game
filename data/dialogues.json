@@ -1,0 +1,243 @@
+{
+  "dialogues": {
+    "mercenary_office_intro": {
+      "id": "mercenary_office_intro",
+      "npc": "용병 사무소 관리인",
+      "description": "용병 사무소에서의 첫 만남",
+      "lines": [
+        {
+          "id": "intro_1",
+          "speaker": "관리인",
+          "text": "어서오세요. 또 한 구의 새로운 용병이 나왔군요.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "intro_2",
+          "speaker": "관리인",
+          "text": "저는 이곳 용병 사무소의 관리인입니다.\n\n당신을 소개해드릴 시간입니다. 먼저 이 세계에 대해\n알아야 할 중요한 몇 가지가 있습니다.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "intro_3",
+          "speaker": "관리인",
+          "text": "이곳은 스페이스프론티어(SF) 행성계입니다.\n인류가 별들을 개척하기 시작한 지는 약 300년이 지났습니다.\n\n당신 같은 인공용병들은 이 위험한 우주 개척 시대에\n대기업들의 필수 인력 자원이 됩니다.\n위험한 임무, 개발 지역의 방어, 운송 호위...\n우리의 고객사들은 다양한 일들을 필요로 합니다.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "intro_4",
+          "speaker": "관리인",
+          "text": "당신은 금방 활성화된 새로운 개체입니다.\n메모리나 실전 경험이 없겠지요.\n\n그렇지만 걱정하지 마세요. 우리 사무소에서는\n당신 같은 신입 용병들을 위한 기본 교육과 임무를\n제공합니다. 차근차근 배워나가면 됩니다.",
+          "pause": true,
+          "event_on_complete": null
+        }
+      ]
+    },
+    "first_meeting": {
+      "id": "first_meeting",
+      "npc": "용병 사무소 관리인",
+      "description": "플레이어와의 첫 대화 - 선택지 포함",
+      "lines": [
+        {
+          "id": "first_1",
+          "speaker": "관리인",
+          "text": "그런데 말이지, 당신의 정보를 좀 더 알아야겠네요.\n당신의 첫인상이 어떤가요?",
+          "pause": false,
+          "choices": [
+            {
+              "id": "choice_professional",
+              "text": "나는 이 일을 위해 만들어졌다고 생각합니다.",
+              "next_dialogue": "response_professional",
+              "event_on_select": null,
+              "attitude_set": "professional"
+            },
+            {
+              "id": "choice_uncertain",
+              "text": "아직 뭘 해야 할지 모르겠습니다.",
+              "next_dialogue": "response_understanding",
+              "event_on_select": null,
+              "attitude_set": "understanding"
+            },
+            {
+              "id": "choice_direct",
+              "text": "당신이 나에게 원하는 게 뭔지 말씀해주세요.",
+              "next_dialogue": "response_direct",
+              "event_on_select": null,
+              "attitude_set": "direct"
+            },
+            {
+              "id": "choice_curious",
+              "text": "이곳에서 살아남으려면 무엇이 필요합니까?",
+              "next_dialogue": "response_respect",
+              "event_on_select": null,
+              "attitude_set": "respect"
+            }
+          ]
+        }
+      ]
+    },
+    "response_professional": {
+      "id": "response_professional",
+      "npc": "용병 사무소 관리인",
+      "description": "전문가적 태도에 대한 반응",
+      "lines": [
+        {
+          "id": "resp_prof_1",
+          "speaker": "관리인",
+          "text": "좋군요. 그런 확신은 소중합니다.\n당신 같은 개체라면 어떤 임무도 충분히 해낼 수 있을 겁니다.",
+          "pause": true,
+          "event_on_complete": null
+        }
+      ]
+    },
+    "response_understanding": {
+      "id": "response_understanding",
+      "npc": "용병 사무소 관리인",
+      "description": "불확실한 태도에 대한 반응",
+      "lines": [
+        {
+          "id": "resp_under_1",
+          "speaker": "관리인",
+          "text": "그건 자연스러운 반응입니다.\n우리가 당신을 가르쳐드릴 테니까요.",
+          "pause": true,
+          "event_on_complete": null
+        }
+      ]
+    },
+    "response_direct": {
+      "id": "response_direct",
+      "npc": "용병 사무소 관리인",
+      "description": "직설적 태도에 대한 반응",
+      "lines": [
+        {
+          "id": "resp_dir_1",
+          "speaker": "관리인",
+          "text": "직설적이네요. 좋습니다.\n우리는 당신에게 임무를 배정하고, 당신은 그것을 완수합니다.\n간단한 거죠.",
+          "pause": true,
+          "event_on_complete": null
+        }
+      ]
+    },
+    "response_respect": {
+      "id": "response_respect",
+      "npc": "용병 사무소 관리인",
+      "description": "지혜로운 질문에 대한 반응",
+      "lines": [
+        {
+          "id": "resp_resp_1",
+          "speaker": "관리인",
+          "text": "지혜로운 질문입니다.\n기술, 경험, 그리고 인내심입니다.",
+          "pause": true,
+          "event_on_complete": null
+        }
+      ]
+    },
+    "second_meeting_professional": {
+      "id": "second_meeting_professional",
+      "npc": "용병 사무소 관리인",
+      "description": "두 번째 대화 - 전문가 태도",
+      "lines": [
+        {
+          "id": "second_prof_1",
+          "speaker": "관리인",
+          "text": "당신의 확신이 좋습니다.\n그런 마음가짐이라면 어떤 임무든 해낼 수 있을 겁니다.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "second_prof_2",
+          "speaker": "관리인",
+          "text": "자, 이제 당신의 첫 임무를 할당해드리겠습니다.\n간단한 것부터 시작합니다.",
+          "pause": true,
+          "event_on_complete": "assign_first_quest"
+        }
+      ]
+    },
+    "second_meeting_understanding": {
+      "id": "second_meeting_understanding",
+      "npc": "용병 사무소 관리인",
+      "description": "두 번째 대화 - 이해하는 태도",
+      "lines": [
+        {
+          "id": "second_under_1",
+          "speaker": "관리인",
+          "text": "걱정하지 마세요.\n우리의 시스템은 신입 용병들을 위해 잘 갖춰져 있습니다.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "second_under_2",
+          "speaker": "관리인",
+          "text": "자, 이제 당신의 첫 임무를 할당해드리겠습니다.\n간단한 것부터 시작합니다.",
+          "pause": true,
+          "event_on_complete": "assign_first_quest"
+        }
+      ]
+    },
+    "second_meeting_direct": {
+      "id": "second_meeting_direct",
+      "npc": "용병 사무소 관리인",
+      "description": "두 번째 대화 - 직설적 태도",
+      "lines": [
+        {
+          "id": "second_dir_1",
+          "speaker": "관리인",
+          "text": "네, 그렇게 이해해주면 됩니다.\n효율적인 태도군요.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "second_dir_2",
+          "speaker": "관리인",
+          "text": "자, 이제 당신의 첫 임무를 할당해드리겠습니다.\n간단한 것부터 시작합니다.",
+          "pause": true,
+          "event_on_complete": "assign_first_quest"
+        }
+      ]
+    },
+    "second_meeting_respect": {
+      "id": "second_meeting_respect",
+      "npc": "용병 사무소 관리인",
+      "description": "두 번째 대화 - 존경 태도",
+      "lines": [
+        {
+          "id": "second_resp_1",
+          "speaker": "관리인",
+          "text": "바로 그것입니다.\n지혜로운 용병이 되길 바랍니다.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "second_resp_2",
+          "speaker": "관리인",
+          "text": "자, 이제 당신의 첫 임무를 할당해드리겠습니다.\n간단한 것부터 시작합니다.",
+          "pause": true,
+          "event_on_complete": "assign_first_quest"
+        }
+      ]
+    },
+    "ending": {
+      "id": "ending",
+      "npc": "용병 사무소 관리인",
+      "description": "게임 오프닝 마무리",
+      "lines": [
+        {
+          "id": "end_1",
+          "speaker": "관리인",
+          "text": "우선은 기본적인 생존 스킬을 익혀야 합니다.\n명제역 주변은 상당히 위험합니다.\n자신을 잘 챙기세요.",
+          "pause": true,
+          "event_on_complete": null
+        },
+        {
+          "id": "end_2",
+          "speaker": "관리인",
+          "text": "그리고 정기적으로 여기 와서 보고하십시오.\n당신의 상태를 확인해야 하거든요.",
+          "pause": true,
+          "event_on_complete": "opening_complete"
+        }
+      ]
+    }
+  }
+}

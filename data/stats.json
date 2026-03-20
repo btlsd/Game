@@ -1,0 +1,58 @@
+{
+  "resources": {
+    "hp": {
+      "name": "신체 건전도",
+      "current": 100,
+      "max": 100,
+      "description": "육체의 물리적 상태입니다."
+    },
+    "mental": {
+      "name": "신경 안정도",
+      "current": 80,
+      "max": 100,
+      "description": "정신적 피로와 스트레스 수치입니다."
+    },
+    "stamina": {
+      "name": "생체 에너지",
+      "current": 50,
+      "max": 50,
+      "description": "오늘 활동 가능한 에너지입니다."
+    }
+  },
+  "attributes": {
+    "strength": { "name": "근력", "value": 10 },
+    "perception": { "name": "인지", "value": 10 },
+    "endurance": { "name": "지구력", "value": 10 },
+    "charisma": { "name": "매력", "value": 10 },
+    "intelligence": { "name": "지능", "value": 10 },
+    "agility": { "name": "민첩", "value": 10 },
+    "neural_regen": { "name": "신경 재생", "value": 10 }
+  },
+  "secondary_stats": {
+    "max_hp": { "name": "최대 체력", "value": 0 },
+    "max_stamina": { "name": "최대 기력", "value": 0 },
+    "max_mental": { "name": "최대 정신력", "value": 0 },
+    "hp_regen": { "name": "체력 회복력", "value": 0 },
+    "reaction_speed": { "name": "반응 속도", "value": 0 },
+    "attack_speed": { "name": "공격 속도", "value": 0 },
+    "run_speed": { "name": "달리기 속도", "value": 0 },
+    "cyborg_capacity": { "name": "신체 개조 허용량", "value": 0 },
+    "carry_capacity": { "name": "소지 중량 허용량", "value": 0 }
+  },
+  "dna_learning": {
+    "current": 0,
+    "threshold": 100,
+    "ready_to_evolve": false
+  },
+  "special": {
+    "cyber_sync": {
+      "name": "나노 동기화율",
+      "value": 15,
+      "unit": "%",
+      "description": "기계 몸과의 동기화 정도입니다. 80% 초과 시 위험합니다."
+    }
+  },
+  "wallet": {
+    "credits": 1250
+  }
+}

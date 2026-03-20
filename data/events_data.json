@@ -1,0 +1,39 @@
+{
+  "events": {
+    "assign_first_quest": {
+      "id": "assign_first_quest",
+      "type": "quest_assignment",
+      "name": "첫 임무 할당",
+      "description": "플레이어에게 첫 번째 임무를 할당합니다.",
+      "actions": [
+        {
+          "type": "log",
+          "message": "첫 번째 임무가 할당되었습니다."
+        },
+        {
+          "type": "dialogue",
+          "dialogue_id": "ending",
+          "wait_for_completion": true
+        }
+      ],
+      "next_event": "opening_complete"
+    },
+    "opening_complete": {
+      "id": "opening_complete",
+      "type": "milestone",
+      "name": "오프닝 완료",
+      "description": "게임 오프닝 시퀀스가 완료됩니다.",
+      "actions": [
+        {
+          "type": "log",
+          "message": "당신은 용병 사무소를 나가 도시의 거리로 향했다..."
+        },
+        {
+          "type": "flag_set",
+          "flag_name": "opening_completed",
+          "value": true
+        }
+      ]
+    }
+  }
+}

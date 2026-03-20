@@ -1,0 +1,101 @@
+{
+  "travel_mechanics": {
+    "base_time_minutes": {
+      "adjacent": 30,
+      "nearby": 60,
+      "far": 120,
+      "very_far": 180
+    },
+    "base_cost": {
+      "credits": {
+        "adjacent": 50,
+        "nearby": 100,
+        "far": 200,
+        "very_far": 300
+      },
+      "stamina": {
+        "adjacent": 10,
+        "nearby": 20,
+        "far": 35,
+        "very_far": 50
+      }
+    },
+    "modifiers": {
+      "agility_bonus": {
+        "time_reduction_per_point": 1.5,
+        "stamina_reduction_per_point": 1.0
+      },
+      "endurance_bonus": {
+        "stamina_reduction_per_point": 1.5,
+        "time_reduction_per_point": 0.5
+      },
+      "danger_level_multiplier": {
+        "0": 1.0,
+        "1": 1.1,
+        "2": 1.2,
+        "3": 1.35,
+        "4": 1.5,
+        "5": 1.75,
+        "6": 2.0
+      }
+    }
+  },
+  "route_distances": {
+    "mercenary_office": {
+      "city_street": { "distance": "adjacent", "time": 30, "base_cost": 50 }
+    },
+    "city_street": {
+      "mercenary_office": { "distance": "adjacent", "time": 30, "base_cost": 50 },
+      "slums": { "distance": "adjacent", "time": 30, "base_cost": 50 },
+      "black_market": { "distance": "adjacent", "time": 30, "base_cost": 50 },
+      "research_lab": { "distance": "adjacent", "time": 30, "base_cost": 50 }
+    },
+    "slums": {
+      "city_street": { "distance": "adjacent", "time": 30, "base_cost": 50 },
+      "black_market": { "distance": "adjacent", "time": 30, "base_cost": 50 }
+    },
+    "black_market": {
+      "city_street": { "distance": "adjacent", "time": 30, "base_cost": 50 },
+      "slums": { "distance": "adjacent", "time": 30, "base_cost": 50 }
+    },
+    "research_lab": {
+      "city_street": { "distance": "adjacent", "time": 30, "base_cost": 50 }
+    },
+    "wasteland_crossroad": {
+      "abandoned_building": { "distance": "adjacent", "time": 30, "base_cost": 100 },
+      "landfill": { "distance": "adjacent", "time": 30, "base_cost": 100 },
+      "industrial_sector": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    },
+    "abandoned_building": {
+      "wasteland_crossroad": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    },
+    "landfill": {
+      "wasteland_crossroad": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    },
+    "industrial_sector": {
+      "military_factory": { "distance": "adjacent", "time": 30, "base_cost": 100 },
+      "general_factory": { "distance": "adjacent", "time": 30, "base_cost": 100 },
+      "processing_facility": { "distance": "adjacent", "time": 30, "base_cost": 100 },
+      "wasteland_crossroad": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    },
+    "military_factory": {
+      "industrial_sector": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    },
+    "general_factory": {
+      "industrial_sector": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    },
+    "processing_facility": {
+      "industrial_sector": { "distance": "adjacent", "time": 30, "base_cost": 100 }
+    }
+  },
+  "event_triggers": {
+    "danger_level_3_plus": {
+      "description": "높은 위험도 지역으로의 이동",
+      "effects": ["stamina_increase_risk", "combat_chance", "anomaly_encounter"]
+    },
+    "late_night": {
+      "description": "밤 시간대 이동",
+      "effects": ["danger_multiplier", "stamina_increase"]
+    }
+  }
+}
