@@ -3,7 +3,7 @@
     "hp": {
       "name": "신체 건전도",
       "current": 150,
-      "max": 150,
+      "max": 220,
       "description": "육체의 물리적 상태입니다."
     },
     "mental": {
@@ -15,7 +15,7 @@
     "stamina": {
       "name": "생체 에너지",
       "current": 120,
-      "max": 120,
+      "max": 128,
       "description": "오늘 활동 가능한 에너지입니다."
     }
   },
@@ -52,11 +52,11 @@
   "secondary_stats": {
     "max_hp": {
       "name": "최대 체력",
-      "value": 150
+      "value": 220
     },
     "max_stamina": {
       "name": "최대 기력",
-      "value": 120
+      "value": 128
     },
     "max_mental": {
       "name": "최대 정신력",
@@ -64,15 +64,15 @@
     },
     "hp_regen": {
       "name": "체력 회복력",
-      "value": 30
+      "value": 31
     },
     "reaction_speed": {
       "name": "반응 속도",
-      "value": 25
+      "value": 40
     },
     "attack_speed": {
       "name": "공격 속도",
-      "value": 17
+      "value": 23
     },
     "run_speed": {
       "name": "달리기 속도",
@@ -80,11 +80,11 @@
     },
     "cyborg_capacity": {
       "name": "신체 개조 허용량",
-      "value": 70
+      "value": 72
     },
     "carry_capacity": {
       "name": "소지 중량 허용량",
-      "value": 150
+      "value": 275
     }
   },
   "dna_learning": {

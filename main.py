@@ -1,35 +1,35 @@
-from modules.menu import show_main_menu, get_menu_choice
-from modules.new_game import handle_new_game
-from modules.load_game import handle_load_game
-from modules.settings import handle_settings
-from modules.gui_manager import launch_gui_with_engine
-from engine import GameEngine
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""SF 일상 시뮬레이션 게임 런처"""
+
+from modules.gui_manager import LaunchingMenuGUI, GameGUI
 
 
 def main():
+    """메인 함수 - 런칭 메뉴를 표시하고 사용자 선택에 따라 게임을 시작합니다"""
     while True:
-        show_main_menu()
-        choice = get_menu_choice()
-
-        if choice == '1':
-            handle_new_game()
-        elif choice == '2':
-            handle_load_game()
-        elif choice == '3':
-            # 새 게임 GUI 모드
-            engine = GameEngine()
-            launch_gui_with_engine(engine)
-        elif choice == '4':
-            # 저장된 게임 로드 후 GUI 모드
-            engine = GameEngine()
-            launch_gui_with_engine(engine)
-        elif choice == '5':
-            handle_settings()
-        elif choice == '6':
-            print("\n게임을 종료합니다.")
+        # 런칭 메뉴 표시
+        menu = LaunchingMenuGUI()
+        action = menu.run()
+        
+        if action == "new_game":
+            # 새 게임 시작
+            game = GameGUI(is_new_game=True)
+            game.start_game()
+        
+        elif action == "load_game":
+            # 게임 불러오기
+            game = GameGUI(is_new_game=False)
+            game.start_game()
+        
+        elif action == "settings":
+            # 설정 (현재는 미구현)
+            pass
+        
+        elif action == "exit":
+            # 게임 종료
             break
-        else:
-            print("잘못된 선택입니다. 1-6 사이의 숫자를 입력하세요.")
+
 
 if __name__ == "__main__":
     main()

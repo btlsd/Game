@@ -5,9 +5,9 @@ from modules.inventory import Inventory
 from modules.travel_manager import TravelManager
 
 class GameEngine:
-    def __init__(self, stats_path='data/stats.json', world_state_path='data/world_state.json'):
-        self.stats_path = stats_path
-        self.world_state_path = world_state_path
+    def __init__(self, save_path='data/stats.json', world_save_path='data/world_state.json'):
+        self.save_path = save_path
+        self.world_save_path = world_save_path
         self.player_data = self._load_stats()
         self.world_state = self._load_world_state()
         self.time_manager = TimeManager(self.world_state)
@@ -21,18 +21,28 @@ class GameEngine:
 
     def _load_stats(self):
         """JSON 파일에서 플레이어 데이터를 로드합니다."""
-        if not os.path.exists(self.stats_path):
-            print(f"오류: {self.stats_path} 파일을 찾을 수 없습니다.")
-            return {}
-        with open(self.stats_path, 'r', encoding='utf-8') as f:
+        if not os.path.exists(self.save_path):
+            # 파일이 없으면 기본 데이터를 로드합니다 (data/stats.json)
+            if os.path.exists('data/stats.json'):
+                with open('data/stats.json', 'r', encoding='utf-8') as f:
+                    return json.load(f)
+            else:
+                print(f"오류: {self.save_path} 파일을 찾을 수 없습니다.")
+                return {}
+        with open(self.save_path, 'r', encoding='utf-8') as f:
             return json.load(f)
     
     def _load_world_state(self):
         """JSON 파일에서 세계 상태를 로드합니다."""
-        if not os.path.exists(self.world_state_path):
-            print(f"오류: {self.world_state_path} 파일을 찾을 수 없습니다.")
-            return {}
-        with open(self.world_state_path, 'r', encoding='utf-8') as f:
+        if not os.path.exists(self.world_save_path):
+            # 파일이 없으면 기본 데이터를 로드합니다 (data/world_state.json)
+            if os.path.exists('data/world_state.json'):
+                with open('data/world_state.json', 'r', encoding='utf-8') as f:
+                    return json.load(f)
+            else:
+                print(f"오류: {self.world_save_path} 파일을 찾을 수 없습니다.")
+                return {}
+        with open(self.world_save_path, 'r', encoding='utf-8') as f:
             return json.load(f)
     
     def _initialize_player_inventory(self):
@@ -67,13 +77,34 @@ class GameEngine:
             self.player_data['inventory'] = {}
         self.player_data['inventory'] = self.player_inventory.to_dict()
         
-        with open(self.stats_path, 'w', encoding='utf-8') as f:
+        with open(self.save_path, 'w', encoding='utf-8') as f:
             json.dump(self.player_data, f, indent=2, ensure_ascii=False)
         
-        with open(self.world_state_path, 'w', encoding='utf-8') as f:
+        with open(self.world_save_path, 'w', encoding='utf-8') as f:
             json.dump(self.world_state, f, indent=2, ensure_ascii=False)
         
         print("[시스템] 데이터가 성공적으로 저장되었습니다.")
+
+    def load_game(self):
+        """저장된 게임을 로드합니다."""
+        try:
+            self.player_data = self._load_stats()
+            self.world_state = self._load_world_state()
+            
+            # 시간 매니저 재초기화
+            self.time_manager = TimeManager(self.world_state)
+            
+            # 인벤토리 재초기화
+            self._initialize_player_inventory()
+            
+            # 2차 능력치 재계산
+            self.recalculate_secondary_stats()
+            
+            print("[시스템] 게임이 성공적으로 로드되었습니다.")
+            return True
+        except Exception as e:
+            print(f"[시스템] 게임 로드 중 오류 발생: {e}")
+            return False
 
     def get_stat(self, category, name):
         """특정 카테고리의 스탯 값을 가져옵니다."""
