@@ -4,6 +4,7 @@
     "time": {
       "day": 1,
       "hour": 9,
+      "minute": 0,
       "date": "2250-01-15"
     }
   },
@@ -49,26 +50,38 @@
       "id": "mercenary_office",
       "name": "용병 사무소",
       "description": "용병들이 임무를 받고 보상을 받는 장소입니다.",
-      "exits": ["city_street"]
+      "exits": [
+        "city_street"
+      ]
     },
     "city_street": {
       "id": "city_street",
       "name": "도시 거리",
       "description": "수많은 상인과 용병들이 오가는 거리입니다.",
-      "exits": ["mercenary_office", "slums", "black_market"],
-      "npcs": ["merchant_01"]
+      "exits": [
+        "mercenary_office",
+        "slums",
+        "black_market"
+      ],
+      "npcs": [
+        "merchant_01"
+      ]
     },
     "slums": {
       "id": "slums",
       "name": "빈민가",
       "description": "어둡고 위험한 지역입니다.",
-      "exits": ["city_street"]
+      "exits": [
+        "city_street"
+      ]
     },
     "black_market": {
       "id": "black_market",
       "name": "암시장",
       "description": "불법적인 거래가 이루어지는 장소입니다.",
-      "exits": ["city_street"]
+      "exits": [
+        "city_street"
+      ]
     }
   },
   "quests": {

@@ -47,6 +47,7 @@ class UISystem:
                 if dest and isinstance(dest, dict):
                     print(f"{i}. {dest.get('name', 'Unknown')} (위험도: {dest.get('danger_level', 0)}/6)")
             
+            print("0. 메뉴로 돌아가기")
             print(f"{len(available_destinations) + 1}. 현재 위치 정보 보기")
             print(f"{len(available_destinations) + 2}. 돌아가기")
             print(f"{'='*50}")
@@ -56,7 +57,10 @@ class UISystem:
             try:
                 choice_num = int(choice)
                 
-                if choice_num == len(available_destinations) + 1:
+                if choice_num == 0:
+                    # 메뉴로 돌아가기
+                    return
+                elif choice_num == len(available_destinations) + 1:
                     # 현재 위치 상세 정보
                     self.travel_manager.show_location_info(current_location_id)
                     continue
@@ -135,13 +139,13 @@ class UISystem:
         print(f"{'='*50}")
         
         while True:
-            choice = self._get_safe_input("이동하시겠습니까? (y/n): ").lower()
+            choice = self._get_safe_input("이동하시겠습니까? (y/n, 0=취소): ").lower()
             if choice in ['y', 'yes', '예']:
                 return True
-            elif choice in ['n', 'no', '아니오']:
+            elif choice in ['n', 'no', '아니오', '0']:
                 return False
             else:
-                print("[경고] y 또는 n을 입력해주세요.")
+                print("[경고] y 또는 n 또는 0을 입력해주세요.")
     
     def show_world_map(self):
         """세계 지도 메뉴를 표시합니다."""

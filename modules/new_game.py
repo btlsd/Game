@@ -177,11 +177,18 @@ def main_game_loop(engine):
         print(f"UI 시스템 초기화 실패: {e}")
         return
     
+    loop_counter = 0
     while True:
         try:
+            loop_counter += 1
+            if loop_counter > 1000:
+                print("[경고] 게임 루프가 너무 오래 반복되었습니다. 메인 메뉴로 돌아갑니다.")
+                break
+
             print(f"\n{'='*50}")
             print("[ 게임 메뉴 ]")
             print(f"{'='*50}")
+            print("0. 메인 메뉴로 돌아가기")
             print("1. 이동 및 탐색")
             print("2. 세계 지도 보기")
             print("3. 상태 확인")
@@ -191,7 +198,10 @@ def main_game_loop(engine):
             
             choice = input("선택: ").strip()
             
-            if choice == '1':
+            if choice == '0':
+                print("메인 메뉴로 돌아갑니다.")
+                break
+            elif choice == '1':
                 ui.show_location_menu()
             
             elif choice == '2':
@@ -213,7 +223,7 @@ def main_game_loop(engine):
                     break
             
             else:
-                print("[경고] 유효한 선택이 아닙니다.")
+                print("[경고] 유효한 선택이 아닙니다. 0-5 사이의 숫자를 입력하세요.")
         
         except KeyboardInterrupt:
             print("\n\n게임을 중단합니다...")

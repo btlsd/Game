@@ -10,8 +10,10 @@ def show_main_menu():
     print("="*40)
     print("1. 새로 시작 (New Game)")
     print("2. 불러오기 (Load Game)")
-    print("3. 설정 (Settings)")
-    print("4. 종료 (Exit)")
+    print("3. GUI 모드 (New Game GUI)")
+    print("4. GUI 모드 불러오기 (Load Game GUI)")
+    print("5. 설정 (Settings)")
+    print("6. 종료 (Exit)")
     print("="*40)
 
 def get_menu_choice():

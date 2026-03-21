@@ -2,42 +2,90 @@
   "resources": {
     "hp": {
       "name": "신체 건전도",
-      "current": 100,
-      "max": 100,
+      "current": 150,
+      "max": 150,
       "description": "육체의 물리적 상태입니다."
     },
     "mental": {
       "name": "신경 안정도",
-      "current": 80,
-      "max": 100,
+      "current": 140,
+      "max": 140,
       "description": "정신적 피로와 스트레스 수치입니다."
     },
     "stamina": {
       "name": "생체 에너지",
-      "current": 50,
-      "max": 50,
+      "current": 120,
+      "max": 120,
       "description": "오늘 활동 가능한 에너지입니다."
     }
   },
   "attributes": {
-    "strength": { "name": "근력", "value": 10 },
-    "perception": { "name": "인지", "value": 10 },
-    "endurance": { "name": "지구력", "value": 10 },
-    "charisma": { "name": "매력", "value": 10 },
-    "intelligence": { "name": "지능", "value": 10 },
-    "agility": { "name": "민첩", "value": 10 },
-    "neural_regen": { "name": "신경 재생", "value": 10 }
+    "strength": {
+      "name": "근력",
+      "value": 22
+    },
+    "perception": {
+      "name": "인지",
+      "value": 20
+    },
+    "endurance": {
+      "name": "지구력",
+      "value": 11
+    },
+    "charisma": {
+      "name": "매력",
+      "value": 9
+    },
+    "intelligence": {
+      "name": "지능",
+      "value": 10
+    },
+    "agility": {
+      "name": "민첩",
+      "value": 10
+    },
+    "neural_regen": {
+      "name": "신경 재생",
+      "value": 10
+    }
   },
   "secondary_stats": {
-    "max_hp": { "name": "최대 체력", "value": 0 },
-    "max_stamina": { "name": "최대 기력", "value": 0 },
-    "max_mental": { "name": "최대 정신력", "value": 0 },
-    "hp_regen": { "name": "체력 회복력", "value": 0 },
-    "reaction_speed": { "name": "반응 속도", "value": 0 },
-    "attack_speed": { "name": "공격 속도", "value": 0 },
-    "run_speed": { "name": "달리기 속도", "value": 0 },
-    "cyborg_capacity": { "name": "신체 개조 허용량", "value": 0 },
-    "carry_capacity": { "name": "소지 중량 허용량", "value": 0 }
+    "max_hp": {
+      "name": "최대 체력",
+      "value": 150
+    },
+    "max_stamina": {
+      "name": "최대 기력",
+      "value": 120
+    },
+    "max_mental": {
+      "name": "최대 정신력",
+      "value": 140
+    },
+    "hp_regen": {
+      "name": "체력 회복력",
+      "value": 30
+    },
+    "reaction_speed": {
+      "name": "반응 속도",
+      "value": 25
+    },
+    "attack_speed": {
+      "name": "공격 속도",
+      "value": 17
+    },
+    "run_speed": {
+      "name": "달리기 속도",
+      "value": 14
+    },
+    "cyborg_capacity": {
+      "name": "신체 개조 허용량",
+      "value": 70
+    },
+    "carry_capacity": {
+      "name": "소지 중량 허용량",
+      "value": 150
+    }
   },
   "dna_learning": {
     "current": 0,
@@ -53,6 +101,26 @@
     }
   },
   "wallet": {
-    "credits": 1250
+    "credits": 500
+  },
+  "player_info": {
+    "name": "e",
+    "appearance": "전투형"
+  },
+  "appearance_data": {
+    "appearance": "전투형"
+  },
+  "enzyme_system": {
+    "current_stability": 4320,
+    "max_stability": 4320
+  },
+  "inventory": {
+    "owner_id": "player",
+    "owner_name": "플레이어",
+    "max_weight": 50.0,
+    "items": {
+      "stimpack": 2,
+      "repair_kit": 1
+    }
   }
 }
