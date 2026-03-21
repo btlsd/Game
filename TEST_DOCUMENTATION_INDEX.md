@@ -103,8 +103,9 @@ Opening Narrative (Press Enter)
   ↓
 Character Creation
   ├─ Name: TestChar
-  ├─ Stats: STR=10 AGI=12 INT=8 PER=20 (Total=50)
-  ├─ Appearance: 전투형 (+2 STR)
+  ├─ Stats: 20 points distribution (min 1, max 20 per stat, 7 stats total)
+  │         STR, AGI, INT, PER, END, CHA, NEU
+  ├─ Appearance: 전투형 (+2 STR, +1 END)
   └─ Confirm: yes
   ↓
 Game Initialization
@@ -126,7 +127,7 @@ NPC Dialogue Sequence
   ↓
 Status Display
   ├─ Character name and appearance
-  ├─ Final stats
+  ├─ Final stats (7 abilities with bonuses)
   ├─ Full player status
   └─ Enzyme system status (72:00)
   ↓
@@ -185,7 +186,7 @@ Ready for Main Game Loop
 | Pass Rate | 100% |
 | Game Phases | 6 |
 | Dialogue Scenes | 5 |
-| Character Stats | 4 |
+| Character Stats | 7 |
 | Appearance Types | 4 |
 | Dialogue Choices | 4 |
 | Starting Resources | 3 |
@@ -201,6 +202,7 @@ Ready for Main Game Loop
 - **Steps:** 5 (intro → name → stats → appearance → confirm)
 - **Validations:** 8+ validation rules
 - **User inputs:** 5 required inputs
+- **Character Stats:** 7 (STR, AGI, INT, PER, END, CHA, NEU)
 
 ### NPC Dialogue
 - **Total lines:** 15+
